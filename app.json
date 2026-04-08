@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "TutoxApp",
+    "slug": "tutox-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "tutox",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.tutox.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.tutox.app"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}

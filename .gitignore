@@ -1,0 +1,50 @@
+# Node
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# React Native
+android/
+ios/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Metro bundler cache
+.metro-cache/
+
+# Expo dev tools
+*.log
+
+# Build files
+build/
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# VS Code
+.vscode/
+
+# IDEs
+.idea/
+
+# Misc
+*.tmp
+*.swp
